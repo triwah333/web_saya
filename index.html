@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website JavaScript Modern</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- JUDUL -->
+        <h1>Website JavaScript Modern 🚀</h1>
+
+        <!-- PROFIL -->
+        <div class="section profile-section">
+
+            <h2>Profil Saya</h2>
+
+            <div class="profile">
+
+                <img src="foto_saya.png" alt="Foto Saya" width="80">
+
+                <div class="text">
+                    <h3>Nama</h3>
+                    <p>Tri Wahyuni</p>
+
+                    <h3>Tentang Saya</h3>
+                    <p>
+                        Saya sedang belajar Web Modern menggunakan HTML,
+                        CSS, dan JavaScript.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TAMPILKAN NAMA -->
+        <div class="section">
+
+            <h2>Tampilkan Nama</h2>
+
+            <input type="text" id="namaInput" placeholder="Masukkan nama">
+
+            <button onclick="tampilkanNama()">
+                Tampilkan
+            </button>
+
+            <p id="hasilNama"></p>
+
+        </div>
+
+        <!-- DAFTAR HOBI -->
+        <div class="section">
+
+            <h2>Daftar Hobi</h2>
+
+            <input type="text" id="hobiInput" placeholder="Masukkan hobi">
+
+            <button onclick="tambahHobi()">
+                Tambah Hobi
+            </button>
+
+            <button onclick="hapusSemua()">
+                Hapus Semua
+            </button>
+
+            <ul id="listHobi"></ul>
+
+        </div>
+
+        <!-- INTERAKSI -->
+        <div class="section">
+
+            <h2>Interaksi JavaScript</h2>
+
+            <button onclick="halo()">
+                Klik Saya
+            </button>
+
+            <button onclick="ubahTeks()">
+                Ubah Teks
+            </button>
+
+            <button onclick="ubahWarna()">
+                Ubah Warna
+            </button>
+
+            <p id="teks">
+                Ini teks awal
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
